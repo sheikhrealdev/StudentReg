@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    color: #6a5acd;
+    text-decoration: underline;
+}
+
+form {
+    background-color: #6a5acd;
+}
+
+table {
+    color: #ffffff;
+}
+
+button {
+    background-color: #ffffff;
+    cursor: pointer;
+}
